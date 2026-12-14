@@ -10,7 +10,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-Ready-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
 [![Documentation](https://img.shields.io/badge/Documentation-Online-4CAF50?style=for-the-badge)](https://s00d.github.io/u-devtools/)
 [![GitHub](https://img.shields.io/github/stars/s00d/u-devtools?style=for-the-badge)](https://github.com/s00d/u-devtools)
-[![Donate](https://img.shields.io/badge/Donate-Donationalerts-ff4081?style=for-the-badge)](https://www.donationalerts.com/r/s00d88)
+[![Donate](https://img.shields.io/badge/Donate-DALink-ff4081?style=for-the-badge)](https://dalink.to/s00d88)
 
 > A comprehensive framework for building custom DevTools tailored to your specific needs.
 

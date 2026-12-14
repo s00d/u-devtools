@@ -9,7 +9,7 @@
 [![npm version](https://img.shields.io/npm/v/@u-devtools/kit/latest?style=for-the-badge)](https://www.npmjs.com/package/@u-devtools/kit)
 [![npm downloads](https://img.shields.io/npm/dw/@u-devtools/kit?style=for-the-badge)](https://www.npmjs.com/package/@u-devtools/kit)
 [![License](https://img.shields.io/npm/l/@u-devtools/kit?style=for-the-badge)](https://www.npmjs.com/package/@u-devtools/kit)
-[![Donate](https://img.shields.io/badge/Donate-Donationalerts-ff4081?style=for-the-badge)](https://www.donationalerts.com/r/s00d88)
+[![Donate](https://img.shields.io/badge/Donate-DALink-ff4081?style=for-the-badge)](https://dalink.to/s00d88)
 
 SDK for creating Universal DevTools plugins. Provides helper functions for plugin development and Web Components adapter to use Vue components from `@u-devtools/ui` in any framework.
 

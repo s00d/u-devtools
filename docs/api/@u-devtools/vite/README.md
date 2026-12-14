@@ -9,7 +9,7 @@
 [![npm version](https://img.shields.io/npm/v/@u-devtools/vite/latest?style=for-the-badge)](https://www.npmjs.com/package/@u-devtools/vite)
 [![npm downloads](https://img.shields.io/npm/dw/@u-devtools/vite?style=for-the-badge)](https://www.npmjs.com/package/@u-devtools/vite)
 [![License](https://img.shields.io/npm/l/@u-devtools/vite?style=for-the-badge)](https://www.npmjs.com/package/@u-devtools/vite)
-[![Donate](https://img.shields.io/badge/Donate-Donationalerts-ff4081?style=for-the-badge)](https://www.donationalerts.com/r/s00d88)
+[![Donate](https://img.shields.io/badge/Donate-DALink-ff4081?style=for-the-badge)](https://dalink.to/s00d88)
 
 Vite plugin for Universal DevTools Kit. Automatically injects DevTools into your Vite application.
 

@@ -6,7 +6,7 @@ to: <%= projectName %>/README.md
 [![npm version](https://img.shields.io/npm/v/<%= packageName %>/latest?style=for-the-badge)](https://www.npmjs.com/package/<%= packageName %>)
 [![npm downloads](https://img.shields.io/npm/dw/<%= packageName %>?style=for-the-badge)](https://www.npmjs.com/package/<%= packageName %>)
 [![License](https://img.shields.io/npm/l/<%= packageName %>?style=for-the-badge)](https://www.npmjs.com/package/<%= packageName %>)
-[![Donate](https://img.shields.io/badge/Donate-Donationalerts-ff4081?style=for-the-badge)](https://www.donationalerts.com/r/s00d88)
+[![Donate](https://img.shields.io/badge/Donate-DALink-ff4081?style=for-the-badge)](https://dalink.to/s00d88)
 
 <%= description %>
 

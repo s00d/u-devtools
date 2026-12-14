@@ -9,7 +9,7 @@
 [![npm version](https://img.shields.io/npm/v/create-u-devtools/latest?style=for-the-badge)](https://www.npmjs.com/package/create-u-devtools)
 [![npm downloads](https://img.shields.io/npm/dw/create-u-devtools?style=for-the-badge)](https://www.npmjs.com/package/create-u-devtools)
 [![License](https://img.shields.io/npm/l/create-u-devtools?style=for-the-badge)](https://www.npmjs.com/package/create-u-devtools)
-[![Donate](https://img.shields.io/badge/Donate-Donationalerts-ff4081?style=for-the-badge)](https://www.donationalerts.com/r/s00d88)
+[![Donate](https://img.shields.io/badge/Donate-DALink-ff4081?style=for-the-badge)](https://dalink.to/s00d88)
 
 CLI tool to scaffold Universal DevTools plugins. Built with [Hygen](https://www.hygen.io/) for easy template management.
 
